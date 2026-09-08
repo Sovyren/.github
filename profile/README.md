@@ -23,7 +23,7 @@
 
 ## About
 
-Sovyren Inc. (dba **Sovyren Labs**) is an R&D company focused on applied AI, software systems, and automation. We design, build, and ship production-grade platforms that help businesses operate with greater precision, less overhead, and measurable intelligence — from solo operators to enterprise teams.
+Sovyren LLC (dba **Sovyren; Sovyren Labs**) is an R&D company focused on applied AI, software systems, and automation. We design, build, and ship production-grade platforms that help businesses operate with greater precision, less overhead, and measurable intelligence — from solo operators to enterprise teams.
 
 Headquartered in Naperville, IL. Founded by [Austin Johnnic](https://linkedin.com/in/a-johnnic).
 
@@ -93,7 +93,7 @@ Both methodologies are designed for AI-assisted development workflows and are ac
 
 <div align="center">
 
-**Sovyren Inc.** · Naperville, IL
+**Sovyren LLC** · Naperville, IL
 
 *Building intelligent systems for how business actually works.*
 
