@@ -29,9 +29,9 @@ Headquartered in Naperville, IL. Founded by [Austin Johnnic](https://linkedin.co
 
 ## Product Ecosystem
 
-### Agints — AI-Native Operations Platform
+### Sovyren Colleagues — AI-Native Operations Platform
 
-> [agints.app](https://agints.app)
+> [colleagues.cv](https://colleagues.cv)
 
 A horizontal, AI-native operations platform with chat as the front door. Build, deploy, and supervise AI colleagues that stay on task across your business.
 
